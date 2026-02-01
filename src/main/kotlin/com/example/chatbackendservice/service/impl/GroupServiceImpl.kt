@@ -1,9 +1,10 @@
-package com.example.chatbackendservice.service
+package com.example.chatbackendservice.service.impl
 
 import com.example.chatbackendservice.dto.GroupDto
 import com.example.chatbackendservice.enums.GroupType
 import com.example.chatbackendservice.model.Group
 import com.example.chatbackendservice.repository.GroupRepository
+import com.example.chatbackendservice.service.GroupService
 import org.springframework.stereotype.Service
 
 @Service

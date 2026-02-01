@@ -1,7 +1,8 @@
-package com.example.chatbackendservice.service
+package com.example.chatbackendservice.service.impl
 
 import com.example.chatbackendservice.model.MemberShip
 import com.example.chatbackendservice.repository.MembershipRepository
+import com.example.chatbackendservice.service.MembershipService
 import org.springframework.stereotype.Service
 import java.time.Instant
 
@@ -20,7 +21,14 @@ class MembershipServiceImpl(
     override fun addMember(
         groupId: Long,
         userId: Long,
-    ): MemberShip = membershipRepository.save(MemberShip(userId = userId, groupId = groupId, lastSeenGroup = Instant.now()))
+    ): MemberShip =
+        membershipRepository.save(
+            MemberShip(
+                userId = userId,
+                groupId = groupId,
+                lastSeenGroup = Instant.now(),
+            ),
+        )
 
     override fun findByUserId(userId: Long): List<MemberShip> = membershipRepository.findByUserId(userId)
 }

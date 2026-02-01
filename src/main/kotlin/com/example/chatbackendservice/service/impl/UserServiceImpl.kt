@@ -1,7 +1,8 @@
-package com.example.chatbackendservice.service
+package com.example.chatbackendservice.service.impl
 
 import com.example.chatbackendservice.model.User
 import com.example.chatbackendservice.repository.UserRepository
+import com.example.chatbackendservice.service.UserService
 import org.springframework.stereotype.Service
 
 @Service

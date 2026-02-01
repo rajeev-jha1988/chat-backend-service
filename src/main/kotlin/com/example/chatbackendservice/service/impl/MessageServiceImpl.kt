@@ -1,10 +1,11 @@
-package com.example.chatbackendservice.service
+package com.example.chatbackendservice.service.impl
 
 import com.example.chatbackendservice.constants.GROUP_USER_MAPPING
 import com.example.chatbackendservice.constants.USER_WEBSOCKET_MAPPING
 import com.example.chatbackendservice.dto.RedisChatPayload
 import com.example.chatbackendservice.model.Message
 import com.example.chatbackendservice.repository.MessageRepository
+import com.example.chatbackendservice.service.MessageService
 import jakarta.transaction.Transactional
 import org.springframework.beans.factory.annotation.Value
 import org.springframework.data.redis.core.RedisTemplate

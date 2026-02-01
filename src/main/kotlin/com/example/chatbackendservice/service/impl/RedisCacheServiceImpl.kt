@@ -1,5 +1,6 @@
-package com.example.chatbackendservice.service
+package com.example.chatbackendservice.service.impl
 
+import com.example.chatbackendservice.service.RedisCacheService
 import org.springframework.data.redis.core.RedisTemplate
 import org.springframework.stereotype.Service
 import java.util.concurrent.TimeUnit
